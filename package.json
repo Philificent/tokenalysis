@@ -21,17 +21,17 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.6",
-    "better-sqlite3": "^13.1.1",
-    "hono": "^4.13.19"
+    "@hono/node-server": "^2.1.11",
+    "better-sqlite3": "^13.2.0",
+    "hono": "^4.13.23"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^26.6.6",
-    "chart.js": "^4.6.1",
+    "@types/node": "^26.6.11",
+    "chart.js": "^4.6.2",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "allowScripts": {
     "better-sqlite3@11.10.0": true,
