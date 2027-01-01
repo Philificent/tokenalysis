@@ -23,7 +23,7 @@
   "dependencies": {
     "@hono/node-server": "^2.2.0",
     "better-sqlite3": "^13.2.0",
-    "hono": "^4.13.28"
+    "hono": "^5.0.5"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^9.6.0",
